@@ -1,0 +1,22 @@
+:root{--bg:#e9e4d4;--ink:#17261f;--case:#14382c;--brass:#d2a62c;--red:#b83a24;--paper:#f7f4ea;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1c16;--ink:#ece6d3;--case:#1d4a3a;--paper:#172a21;--red:#f07a5f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1c16;--ink:#ece6d3;--case:#1d4a3a;--paper:#172a21;--red:#f07a5f;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:28px 18px;display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));align-items:start}
+h1{font-size:clamp(2.6rem,7vw,4.4rem);line-height:.92;margin:0 0 22px;letter-spacing:-.03em;font-weight:800}
+h2{font-size:1.25rem;margin:26px 0 8px}
+input{width:100%;font:500 1.15rem "Fira Code",monospace;padding:14px;border:3px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:4px}
+button{font:800 .95rem "Bricolage Grotesque",sans-serif;padding:9px 14px;border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:40px;cursor:pointer}
+button:hover{background:var(--brass);color:#17261f}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#verdict{font-size:1.9rem;font-weight:800;margin:20px 0 0;line-height:1.1}
+.body{background:var(--case);border-radius:18px;padding:8px 16px 20px;color:#f3edda}
+ul{list-style:none;padding:0;margin:18px 4px 0;columns:2;font-size:.9rem}
+li{break-inside:avoid;margin-bottom:6px;opacity:.7}
+li:before{content:"○ "}
+li.on{opacity:1;font-weight:800}li.on:before{content:"● ";color:var(--brass)}
+.alt{display:flex;gap:10px;align-items:center;justify-content:space-between;border-bottom:2px dotted;padding:10px 0}
+.alt code{font:500 .9rem "Fira Code",monospace;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
